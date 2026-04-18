@@ -1,0 +1,19 @@
+# Compiled Binaries (Linux/Mac/Win)
+server
+server.exe
+*.o
+
+# Neovim / Vim junk
+*.swp
+*.swo
+*.un~
+Session.vim
+.netrwhist
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Optional: Ignore your blog posts if they are just for local testing
+posts/*.txt
+
